@@ -1,0 +1,21 @@
+# AgriSync AI - Demand Forecasting Engine
+# Python 3.11+ Dependencies (optimized for Python 3.13)
+
+# Web Framework
+fastapi>=0.115.0
+uvicorn[standard]>=0.32.0
+pydantic>=2.10.0
+pydantic-settings>=2.7.0
+python-multipart>=0.0.22  # For file upload support
+
+# Machine Learning
+scikit-learn==1.5.2
+numpy>=2.0.0
+
+# Optional: Database (for future phases)
+# psycopg2-binary==2.9.9
+# sqlalchemy==2.0.25
+
+# Development & Testing (optional)
+pytest>=8.3.0
+httpx>=0.28.0
